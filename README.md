@@ -9,8 +9,11 @@ Get the next date (DateTime object) by frequency.
 To install frequency-generator with Composer just run :
 
 ```bash
-$ composer require ecommit/frequency-generator
+$ composer require e-commit/frequency-generator
 ```
+
+> **_NOTE:_** Before version 2.2.0, this package was named `ecommit/frequency-generator` (same code and PHP namespace):
+> replace it with `e-commit/frequency-generator` in your `composer.json`.
 
 ## Usage ##
 

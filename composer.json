@@ -1,5 +1,5 @@
 {
-    "name": "ecommit/frequency-generator",
+    "name": "e-commit/frequency-generator",
     "description": "Get the next date by frequency.",
     "keywords": ["frequency", "period", "day", "week", "month", "quart", "half year", "year", "dayly", "weekly", "monthly", "quartly", "yearly"],
     "type": "library",
@@ -18,6 +18,9 @@
     },
     "require": {
         "php": "^7.4|^8.0"
+    },
+    "replace": {
+        "ecommit/frequency-generator": "self.version"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.88",
